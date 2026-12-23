@@ -3,7 +3,7 @@
 
 package:
   name: r-resquin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f26adf00055c9d503c99400040d919713f6b728e47244768b14a8f58e1cbcf71
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
